@@ -856,7 +856,7 @@ h3{font-size:22px}
 .home-services .service-quicklink{font-size:13px;font-weight:700;color:var(--navy);border-bottom:2px solid var(--orange);line-height:1.4}
 .home-services .service-quicklink:hover{color:var(--orange)}
 .home-services .service .btn{padding:12px 19px}
-.service-media img.logo-img{mix-blend-mode:multiply}
+.service-media img.logo-img{mix-blend-mode:multiply;width:66%;max-width:66%;height:auto;max-height:76px;object-fit:contain}
 @media (max-width:900px){.home-services .service{flex-basis:calc((100% - 24px)/2)}}
 @media (max-width:620px){.home-services .service{flex-basis:100%}.home-services .service-media{height:170px}}
 /* products hub: two jump boxes, five-column brand grid */
